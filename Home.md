@@ -2,22 +2,6 @@
 
 欢迎来到 Sikuwa 开发者文档！本 Wiki 帮助你快速理解和贡献 Sikuwa 项目。
 
-##  文档导航
-
-### 新手必读
-- [快速开始](./01-Quick-Start.md) - 5 分钟了解 Sikuwa
-- [项目概览](./02-Project-Overview.md) - 项目结构和核心特性
-
-### 开发指南
-- [架构设计](./03-Architecture.md) - 系统设计和模块关系
-- [模块指南](./04-Modules-Guide.md) - 各个模块详细说明
-- [贡献指南](./05-Contributing.md) - 如何参与项目
-
-### 参考资料
-- [版本号规范](./06-Versioning.md) - 版本号管理体系
-- [常见问题](./07-FAQ.md) - 常见问题和解答
-- [性能优化](./08-Performance.md) - 性能测试和基准
-
 ---
 
 ##  Sikuwa 是什么？
